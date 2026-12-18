@@ -6,8 +6,8 @@ company. Served by GitHub Pages from `main`; `CNAME` holds the domain. No build 
 push to `main`. To preview, run `python3 -m http.server` in this folder (GoatCounter skips counting on
 localhost).
 
-History: this repo started as a copy of `tdb-project/jiracorp-site` (jiracorp.co.in, 2026-11-09). That
-domain now redirects here.
+History: this repo started as a copy of `jiracorp-site` (jiracorp.co.in, 2026-11-09). That
+domain now redirects here. Both repos moved from the `tdb-project` GitHub org to `AsvanLabs` on 2026-12-18.
 
 ## Design
 
@@ -60,8 +60,9 @@ Registrar and DNS: Squarespace Domains. The "Squarespace Defaults" preset (A, `w
 removed on 2026-11-11.
 
 - `@` A: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-- `www` CNAME: `tdb-project.github.io` (redirects to the apex)
-- `_github-pages-challenge-tdb-project` TXT: GitHub domain verification for the org; keep it
+- `www` CNAME: `asvanlabs.github.io` (redirects to the apex; was `tdb-project.github.io` until the 2026-12-18 org move)
+- `_github-pages-challenge-asvanlabs` TXT: GitHub Pages domain verification for the `AsvanLabs` org; keep it.
+  The old `_github-pages-challenge-tdb-project` record goes once tdb-project's verification is removed.
 - MX, SPF (`@` TXT), DKIM (`google._domainkey`) and DMARC (`_dmarc`) are Google Workspace mail; leave
   them alone. DMARC reports go to `hello@`.
 - `_domainconnect` CNAME is Squarespace's; harmless.
