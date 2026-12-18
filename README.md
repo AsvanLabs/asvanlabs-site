@@ -62,7 +62,7 @@ removed on 2026-11-11.
 - `@` A: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
 - `www` CNAME: `asvanlabs.github.io` (redirects to the apex; was `tdb-project.github.io` until the 2026-12-18 org move)
 - `_github-pages-challenge-asvanlabs` TXT: GitHub Pages domain verification for the `AsvanLabs` org; keep it.
-  The old `_github-pages-challenge-tdb-project` record goes once tdb-project's verification is removed.
+  The old `_github-pages-challenge-tdb-project` record was deleted on 2026-12-18.
 - MX, SPF (`@` TXT), DKIM (`google._domainkey`) and DMARC (`_dmarc`) are Google Workspace mail; leave
   them alone. DMARC reports go to `hello@`.
 - `_domainconnect` CNAME is Squarespace's; harmless.
