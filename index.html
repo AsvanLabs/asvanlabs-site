@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Asvan Labs</title>
-  <meta name="description" content="Asvan Labs is an early-stage technology startup building secure, self-hosted products that close the gaps between data, people and AI. Our first product is The Data-Bridge. A JIRA Corp Private Limited company.">
+  <meta name="description" content="Asvan Labs is an early-stage technology startup building secure, self-hosted products that close the gaps between data, people and AI. Our first product is The Data-Bridge; Akshar, a post-quantum cryptography scanner, is in development. A JIRA Corp Private Limited company.">
   <link rel="canonical" href="https://asvanlabs.com/">
   <meta name="theme-color" content="#070B14">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Asvan Labs">
   <meta property="og:url" content="https://asvanlabs.com/">
   <meta property="og:title" content="Asvan Labs">
-  <meta property="og:description" content="Software that closes the gaps between data, people and AI, with security designed in. Makers of The Data-Bridge.">
+  <meta property="og:description" content="Software that closes the gaps between data, people and AI, with security designed in. Makers of The Data-Bridge and Akshar.">
   <meta property="og:image" content="https://asvanlabs.com/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -40,13 +40,21 @@
       "name": "JIRA Corp Private Limited",
       "legalName": "JIRA Corp Private Limited"
     },
-    "owns": {
-      "@type": "SoftwareApplication",
-      "name": "The Data-Bridge",
-      "url": "https://tdb.asvanlabs.com/",
-      "applicationCategory": "DeveloperApplication",
-      "operatingSystem": "Linux (Docker)"
-    }
+    "owns": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "The Data-Bridge",
+        "url": "https://tdb.asvanlabs.com/",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Linux (Docker)"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Akshar",
+        "description": "Finds classical public-key cryptography in code, configuration, dependencies and TLS endpoints and recommends NIST post-quantum replacements. In development.",
+        "applicationCategory": "SecurityApplication"
+      }
+    ]
   }
   </script>
   <style>
@@ -151,6 +159,9 @@
     .p-id .by .wm { color: var(--faint); font-weight: 600; letter-spacing: 0; gap: 5px; }
     .p-id .by .wm img { width: 1.3em; height: 1.3em; }
     .p-id .status { margin-left: auto; font-family: var(--mono); font-size: .72rem; color: #4ADE80; border: 1px solid rgba(74,222,128,.35); border-radius: 999px; padding: 3px 10px; }
+    .p-id .status.dev { color: var(--progress); border-color: rgba(45,212,191,.4); }
+    .product + .product { margin-top: 16px; }
+    .product[id] { scroll-margin-top: 80px; }
     .p-main h3 { font-size: clamp(1.35rem, 2.4vw, 1.75rem); line-height: 1.22; }
     .p-main > p { color: var(--dim); margin: 0; max-width: 56ch; }
     .pillars { list-style: none; margin: 4px 0 6px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
@@ -260,6 +271,10 @@
             <a class="menu-item" href="https://tdb.asvanlabs.com/" target="_blank" rel="noopener">
               <img class="pmark" src="tdb-mark.svg" alt="" width="22" height="22">
               <span><b>The Data-Bridge <span class="ext" aria-hidden="true">↗</span></b><small>Governed, audited AI access to your data</small></span>
+            </a>
+            <a class="menu-item" href="#akshar">
+              <img class="pmark" src="akshar-mark.svg" alt="" width="22" height="22">
+              <span><b>Akshar</b><small>Post-quantum cryptography inventory · in development</small></span>
             </a>
             <span class="menu-soon">More products coming soon</span>
           </div>
@@ -400,6 +415,61 @@
                 <span class="chip">AI agents <em>MCP</em></span>
                 <span class="chip">Applications <em>REST</em></span>
                 <span class="chip">psql · BI tools <em>Postgres wire</em></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" id="akshar" aria-labelledby="akshar-h">
+          <div class="p-top">
+            <div class="p-main">
+              <div class="p-id">
+                <img class="pmark" src="akshar-mark.svg" alt="" width="34" height="34">
+                <b id="akshar-h">Akshar</b>
+                <span class="by">by <span class="wm"><img src="logo-mark.svg" alt="" width="20" height="20">Asvan Labs</span></span>
+                <span class="status dev">In development</span>
+              </div>
+              <h3>Find the cryptography a quantum computer will break, and what replaces it.</h3>
+              <p>Akshar scans code, configuration, dependencies and TLS endpoints for classical public-key cryptography such as RSA, ECDSA and Diffie-Hellman, and says what each one should move to under the NIST post-quantum standards.</p>
+              <ul class="pillars">
+                <li><b>NIST standards only</b><span>ML-KEM, ML-DSA, SLH-DSA, and X25519MLKEM768 for hybrid TLS.</span></li>
+                <li><b>Air-gapped by default</b><span>Your code goes only to a model you run yourself, unless you allow otherwise.</span></li>
+                <li><b>An inventory you can hand over</b><span>A CycloneDX cryptographic bill of materials, plus SARIF for code scanning.</span></li>
+              </ul>
+              <div class="row">
+                <a class="btn primary" href="mailto:hello@asvanlabs.com?subject=Akshar">Ask about early access</a>
+              </div>
+            </div>
+            <dl class="facts">
+              <div><dt>Runs on</dt><dd>Your own machine or CI pipeline, as a single command-line binary</dd></div>
+              <div><dt>Reads</dt><dd>Go, Python, JavaScript and TypeScript, Java, Kotlin, Rust, C#, Lua, Terraform, configuration files and package manifests</dd></div>
+              <div><dt>Reports</dt><dd>CycloneDX 1.6 CBOM, SARIF 2.1.0, an HTML report and Markdown pull-request comments</dd></div>
+            </dl>
+          </div>
+          <div class="p-flow">
+            <div class="flow" role="img" aria-label="Diagram: code, configuration, dependencies and TLS endpoints flow into Akshar, which finds classical cryptography and recommends NIST post-quantum replacements, then produces a CycloneDX CBOM, SARIF alerts and reports.">
+              <div class="col">
+                <span class="h">What it reads</span>
+                <span class="chip">Source code <em>repo</em></span>
+                <span class="chip">Configs · Terraform <em>iac</em></span>
+                <span class="chip">Dependencies <em>manifests</em></span>
+                <span class="chip">TLS endpoints <em>network</em></span>
+              </div>
+              <div class="wire" aria-hidden="true"></div>
+              <div class="core">
+                <span class="name"><img class="pmark" src="akshar-mark.svg" alt="" width="22" height="22">Akshar</span>
+                <ul>
+                  <li>classical crypto found</li>
+                  <li>NIST replacement named</li>
+                  <li>air-gapped by default</li>
+                </ul>
+              </div>
+              <div class="wire" aria-hidden="true"></div>
+              <div class="col">
+                <span class="h">What you get</span>
+                <span class="chip">CBOM <em>CycloneDX</em></span>
+                <span class="chip">Code scanning <em>SARIF</em></span>
+                <span class="chip">Reports <em>HTML · Markdown</em></span>
               </div>
             </div>
           </div>

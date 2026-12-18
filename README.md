@@ -25,8 +25,13 @@ domain now redirects here. Both repos moved from the `tdb-project` GitHub org to
 - **Sections:** hero, Who we are, What drives us, Products, Latest, Contact. The header's Products menu opens each
   product's own site in a new tab. Products keep their own marks, on the same tile as the Asvan Labs `<A>` (The Data-Bridge:
   a white arch over a teal deck on two piers, `tdb-mark.svg`, from 2026-11-13; the same SVG is the
-  docs logo and, inline, the tdb.asvanlabs.com header, footer, 404 and favicon) and appear as "<Product> by Asvan Labs" on this site.
-- **Adding a product:** one item in the Products menu and one card in the Products section.
+  docs logo and, inline, the tdb.asvanlabs.com header, footer, 404 and favicon; Akshar: a magnifier between the
+  code brackets with a teal handle, `akshar-mark.svg`, the same mark as the `asvanlabs-pqc` GitHub avatar) and appear
+  as "<Product> by Asvan Labs" on this site.
+- **Adding a product:** one item in the Products menu and one card in the Products section. A product without a
+  public site yet (Akshar, from 2026-12-18) gets the status "In development" (`.status.dev`), a menu item that
+  links to its card (`#akshar`) instead of opening a new tab, an "Ask about early access" mail button instead of
+  site and GitHub links, and no Latest entry until something public can be linked as evidence.
 - **Latest:** newest first, four entries, each something that was run or released (never a plan), dated, with a link to the evidence. Drop the oldest when adding one.
 
 ## Rules for the copy
@@ -46,7 +51,7 @@ domain now redirects here. Both repos moved from the `tdb-project` GitHub org to
   the `asvanlabs` site at `asvanlabs.goatcounter.com`. Refresh the file from https://gc.zgo.at/count.js
   now and then.
 - `fonts/`: Latin subsets of Geist and JetBrains Mono (OFL, see `fonts/OFL.txt`).
-- `logo-mark.svg`, `favicon.svg` (same tile, heavier strokes for small sizes), `favicon-32.png`,
+- `logo-mark.svg`, `favicon.svg` (same tile, heavier strokes for small sizes), `tdb-mark.svg` and `akshar-mark.svg` (product marks), `favicon-32.png`,
   `apple-touch-icon.png` (square, iOS rounds it), `og.png` (1200×630 social card).
 - `brand/`: LinkedIn cover (`linkedin-cover-1128x191.png`, and `-2256x382.png` for sharp displays) and its
   source `linkedin-cover.html` (render at 1128×191; keep text clear of the lower-left, where LinkedIn puts the logo).
