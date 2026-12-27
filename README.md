@@ -32,7 +32,7 @@ domain now redirects here. Both repos moved from the `tdb-project` GitHub org to
   public site yet (Akshar, from 2026-12-18) gets the status "In development" (`.status.dev`), a menu item that
   links to its card (`#akshar`) instead of opening a new tab, an "Ask about early access" mail button instead of
   site and GitHub links, and no Latest entry until something public can be linked as evidence.
-- **Latest:** newest first, four entries, each something that was run or released (never a plan), dated, with a link to the evidence. Drop the oldest when adding one.
+- **Latest:** newest first, five dated entries and the standing security one, each something that was run or released (never a plan), dated, with a link to the evidence. Drop the oldest when adding one.
 
 ## Rules for the copy
 
